@@ -1,0 +1,225 @@
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Oswald:wght@200..700&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Josefin",serif;
+}
+body{
+    background: url('vecteezy_abstract-white-background-with-wavy-shapes-flowing-and_36340712.jpg');
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+/* #nav_bar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 80%;
+}
+nav{
+    justify-content: center;
+    display: flex;
+    margin: 1rem;
+    
+}
+nav div img{
+    padding: 0rem 0.1rem;
+}
+nav div p{
+    padding: 0rem 0.1rem;
+    color: blue;
+    font-size: 1.4rem;
+} */
+.app{
+    background: white;
+    width: 90%;
+    max-width: 600px;
+    margin: 100px auto 0;
+    border-radius: 10px;
+    padding: 30px;
+    
+}
+.app h1{
+    font-weight:25px;
+    color: #475569;
+    font-weight: 600;
+   
+    padding-bottom: 20px;
+}
+.header {
+  display: flex;
+  justify-content: space-between; 
+   border-bottom: 1px solid #333 ;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+#timer {
+  font-size: 48px;
+  font-weight: bold;
+  color: #333;
+}
+#warning {
+  margin-top: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #d9534f; /* red text for urgency */
+  text-align: right;
+}
+.quiz{
+    padding: 10px 0;
+    flex: 1; 
+}
+.quiz h2{
+    font-size: 28px;
+    color: black;
+    font-weight: 60;
+}
+.btn{
+    background: white;
+    color: black;
+    font-weight: 500;
+    font-size: 20px;
+    width: 100%;
+    border: 1px solid #222;
+    padding: 10px;
+    margin: 10px 0;
+    text-align: left;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+.btn:hover{
+    
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+ 
+}
+.button-container {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  gap: 10px;
+}
+
+#prev-btn,
+#next-btn {
+  background: #475569;
+  color: #fff;
+  font-weight: 500;
+  width: 150px;
+  border: 0;
+  padding: 10px;
+  border-radius: 4px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+#prev-btn:hover,
+#next-btn:hover {
+    background: #6c819d;
+}
+#submit-btn {
+  background: #475569;
+  color: white;
+  font-weight: 500;
+  font-size: 28px;
+  width: 100%;
+  border: 0;
+  padding: 10px;
+  border-radius: 4px;
+  margin-top: 10px;
+  cursor: pointer;
+  text-align: center;
+}
+#submit-btn:hover {
+  background: #0ea5e9;
+}
+/* width: 100%;
+    padding: 12px;
+    background:#ee9f56;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    color: #fff;
+    font-weight: 500;
+    margin-bottom: 20px;
+    transition:0.5s;*/
+ footer {
+  width: 100%;
+  background: white;
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;  
+  margin-top: auto; 
+}
+footer .text {
+  max-width: 100%;
+
+}
+footer .text span{
+  font-size: 17px;
+  font-weight: 800;
+  color: black;
+}
+footer .text span a{
+  font-weight: 800;
+  color: black;
+  text-decoration: none;
+}
+footer .text span a:hover{
+  text-decoration: underline;
+}
+
+
+@media (max-width: 480px) {
+    /*body { 
+        display: flex; 
+        justify-content: center; 
+        align-items: center; 
+        min-height: 100vh;
+     }*/
+    .quiz {
+        padding: 20px;
+        margin: 30px auto;
+    }
+
+    .quiz h1 {
+        font-size: 20px;
+    }
+
+    .exam h2 {
+        font-size: 18px;
+    }
+
+    .btn {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    #next-btn {
+        width: 100%;
+        font-size: 14px;
+        padding: 10px;
+    }
+    footer .text span {
+        font-size: 15px; 
+    }
+} 
+/* 
+start with floating done.
+remove the red and green put radio infront of the tab done
+submit should calculate the score done
+welcome page by ethical
+telling dem to get pen and paper
+another page telling them about the exam 
+dont restart the page it takes 30 mins */
